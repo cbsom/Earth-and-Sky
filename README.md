@@ -8,17 +8,15 @@ Earth & Sky displays a high-resolution world map in a single window. The dayligh
 
 ### Flat map and globe
 
-![Earth & Sky flat map showing day and night across the world](outputs/Earth-and-Sky/screenshots/flat-map-overview.png)
+![Earth & Sky flat map with day and night shading and constellation overlays](outputs/Earth-and-Sky/screenshots/flat-map-constellations.png)
 
-![Earth & Sky globe showing the sunlit Earth and nearby planet markers](outputs/Earth-and-Sky/screenshots/globe-overview.png)
+![Earth & Sky globe with the surrounding constellation sphere](outputs/Earth-and-Sky/screenshots/globe-constellations.png)
 
-### My Location and horizon
+### My Location and view controls
 
-These views show the selected location, its horizon, and the location information panel.
+![Earth & Sky flat map with the selected horizon and My Location panel](outputs/Earth-and-Sky/screenshots/flat-map-location-info.png)
 
-![Earth & Sky 1.0 — flat map and location information](outputs/Earth-and-Sky/screenshots/flat-map-1.0.png)
-
-![Earth & Sky 1.0 — globe and location information](outputs/Earth-and-Sky/screenshots/globe-1.0.png)
+![Earth & Sky globe with the time navigation and layer controls visible](outputs/Earth-and-Sky/screenshots/globe-controls.png)
 
 The application is built with **C++17 and Qt Quick/QML**. It runs locally, works offline, and updates every 30 seconds in live mode using the computer's current time. Time navigation can hold the entire sky at a selected instant. There are no accounts, API keys, map servers, or runtime downloads.
 
